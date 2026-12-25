@@ -35,7 +35,7 @@ An AI-powered learning assistant designed to help students understand lectures t
 
 🔗 **Project Repository:** [CognifyED AI PRO](https://github.com/BHOOMIKA1282/CognifyED-AI-PRO)
 
-## 📊 GitHub Statistics
+
 ## 📊 GitHub Statistics
 
 You can explore my repositories, projects, and coding contributions here:
