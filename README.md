@@ -1,8 +1,8 @@
 # Hi there! 👋 I'm Bhoomika
 
-🎓 Third-Year Computer Science Engineering Student
+🎓 Fourth-Year Computer Science Engineering Student
 
-💻 Aspiring Software Developer | Technology Enthusiast
+💻 Aspiring Python Developer | Technology Enthusiast
 
 Welcome to my GitHub profile! I'm passionate about learning new technologies, developing practical solutions, and building projects that solve real-world problems.
 
